@@ -26,3 +26,59 @@
   color: white;
   text-align: center;
 }
+.about {
+  max-width: 580px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+.menu { 
+  max-width: 1200px; 
+  margin: auto; 
+  padding: 60px 20px; 
+  text-align: center;
+} 
+.menu-grid { 
+  display: grid; 
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 30px; 
+  text-align: center;
+} 
+.menu-card { 
+  overflow: hidden; 
+  border-radius: 15px; 
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1); 
+  background: white; 
+} 
+.menu-card img { 
+  width: 100%; 
+  display: block; 
+} 
+.menu-card h3, .menu-card p { 
+  padding: 0 20px; 
+}
+.gallery {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.gallery-grid img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+/* CSS 樣式 */
+/* 網站頁尾，顯示店名與簡短的品牌標語 */
+.footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 30px 20px;
+}
+
