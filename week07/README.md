@@ -2,7 +2,7 @@
 
 ## 1. 本週成品網址
 
-- [點我看網頁成品](https://你的帳號.github.io/專案名稱/week07/)
+- [點我看網頁成品](https://zealjohn.github.io/web-design-2026-john/week07/index.html)
 
 ## 2. 本週個人化修改（我改了哪裡？）
 
