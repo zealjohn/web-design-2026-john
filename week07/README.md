@@ -1,4 +1,4 @@
-<img width="1894" height="795" alt="image" src="https://github.com/user-attachments/assets/e9e51bb4-236d-4646-a781-2d3f263cb513" /># WXX｜商業網站版型咖啡店完整首頁
+# W07｜商業網站版型咖啡店完整首頁
 
 
 ## 1. 本週成品網址
